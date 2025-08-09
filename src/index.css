@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+:root {
+    --dark-black: #121212;
+  }
